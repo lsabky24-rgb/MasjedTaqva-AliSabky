@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مسجد تقوا</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🕌 مسجد تقوا</h1>
+
+<p>به وب‌سایت رسمی مسجد تقوا خوش آمدید</p>
+
+</header>
+
+<nav>
+
+<a href="#">خانه</a>
+
+<a href="#">درباره مسجد</a>
+
+<a href="#">گالری تصاویر</a>
+
+<a href="#">کمک مالی</a>
+
+<a href="#">تماس</a>
+
+</nav>
+
+<section class="card">
+
+<h2>اطلاعات مسجد</h2>
+
+<p><strong>نام مسجد:</strong> مسجد تقوا</p>
+
+<p><strong>سرپرست مسجد:</strong> علی سابکی</p>
+
+<p><strong>شماره کارت:</strong></p>
+
+<p style="font-size:22px;color:#0b6b3a;font-weight:bold;">
+5022291574995112
+</p>
+
+<button onclick="copyCard()">
+کپی شماره کارت
+</button>
+
+<p><strong>آدرس مسجد:</strong></p>
+
+<p>
+استان سیستان و بلوچستان<br>
+شهرستان بمپور<br>
+روستای علی‌آباد
+</p>
+
+</section>
+
+<section class="card">
+<section class="card">
+
+<h2>🕌 درباره مسجد</h2>
+
+<p>
+مسجد تقوا در روستای علی‌آباد، دهستان خیرآباد، شهرستان بمپور در حال ساخت است.
+</p>
+
+<p>
+هدف از ساخت این مسجد، ایجاد مکانی مناسب برای عبادت خداوند، اقامه نماز، برگزاری برنامه‌های دینی، فرهنگی و خدمت به مردم منطقه است.
+</p>
+
+<p>
+سرپرست مسجد:
+<strong>علی سابکی</strong>
+</p>
+
+</section>
+<h2>📸 تصاویر ساخت مسجد</h2>
+
+<div class="gallery">
+
+<div class="gallery">
+
+<img src="images/photo1.jpg" alt="تصویر 1">
+
+<img src="images/photo2.jpg" alt="تصویر 2">
+
+<img src="images/photo3.jpg" alt="تصویر 3">
+
+<img src="images/photo4.jpg" alt="تصویر 4">
+
+<img src="images/photo5.jpg" alt="تصویر 5">
+
+<img src="images/photo6.jpg" alt="تصویر 6">
+
+<img src="images/photo7.jpg" alt="تصویر 7">
+
+</div>
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>💳 کمک به ساخت مسجد</h2>
+
+<p>
+اگر مایل به مشارکت در ساخت مسجد تقوا هستید، می‌توانید کمک‌های خود را به شماره کارت زیر واریز کنید.
+</p>
+
+<p style="font-size:22px;color:#0b6b3a;font-weight:bold;">
+5022291574995112
+</p>
+
+<button onclick="copyCard()">
+کپی شماره کارت
+</button>
+
+</section>
+<section class="card">
+
+<h2>📞 تماس با ما</h2>
+
+<p><strong>سرپرست مسجد:</strong> علی سابکی</p>
+
+<p><strong>پاسخگویی:</strong> ربات ۲۴ ساعته</p>
+
+<p><strong>آدرس:</strong><br>
+استان سیستان و بلوچستان<br>
+شهرستان بمپور<br>
+دهستان خیرآباد<br>
+روستای علی‌آباد
+</p>
+
+<p style="color:#0b6b3a;font-weight:bold;">
+از همراهی و حمایت شما در ساخت مسجد تقوا سپاسگزاریم.
+</p>
+
+<section class="card">
+
+<h2>📍 موقعیت مسجد تقوا</h2>
+
+<iframe
+    src="https://www.google.com/maps?q=27.183605,60.477365&z=17&output=embed"
+    width="100%"
+    height="350"
+    style="border:0;border-radius:12px;"
+    loading="lazy"
+    allowfullscreen>
+</iframe>
+
+<br><br>
+
+<a href="https://www.google.com/maps?q=27.183605,60.477365" target="_blank">
+    <button>🧭 مسیر‌یابی تا مسجد</button>
+</a>
+
+</section>
+<section class="card">
+
+<h2>🧾 ثبت رسید کمک</h2>
+
+<input id="donorName" type="text" placeholder="نام و نام خانوادگی">
+
+<br><br>
+
+<input id="donorAmount" type="number" placeholder="مبلغ کمک (تومان)">
+
+<br><br>
+
+<input id="trackingCode" type="text" placeholder="شماره پیگیری">
+
+<br><br>
+
+<input id="receiptImage" type="file" accept="image/*">
+
+<br><br>
+
+<button onclick="saveReceipt()">
+ثبت رسید
+</button>
+
+<div id="receiptResult"></div>
+
+</section>
+<footer>
+
+<p>تمامی حقوق محفوظ است © مسجد تقوا</p>
+
+<p>طراحی و توسعه: علی سابکی</p>
+
+</footer>
+<div class="chatbot">
+
+<button onclick="openChat()">
+🤖 ربات مسجد
+</button>
+
+<div id="chatWindow" style="display:none;">
+
+<div id="chatBox">
+<p><b>🤖 ربات:</b> سلام، من ربات پاسخگوی مسجد تقوا هستم. چگونه کمک کنم؟</p>
+</div>
+
+<input id="userInput" type="text" placeholder="سؤال خود را بنویسید">
+
+<button onclick="sendMessage()">
+ارسال
+</button>
+
+</div>
+
+</div>
+
+<script src="chatbot.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
